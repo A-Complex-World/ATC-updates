@@ -1,7 +1,7 @@
 {
-  "version": "0.41.3",
-  "build": "79",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.3-79-8620d497cde72894-Apple-Silicon.dmg",
-  "sha256": "8620d497cde72894d5508d4da8187af2c862fbd7d5d36094b6e81f4477b31529",
-  "notes": "ATC Cloud and ATC Web now have dedicated addresses.\nNew cloud teams use atc-cloud.d0mains.xyz. Browser pairing and employee access use atc-web.d0mains.xyz.\nExisting teams and older connection links remain compatible.\n"
+  "version": "0.41.4",
+  "build": "80",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.4-80-57bc371db5c1b108-Apple-Silicon.dmg",
+  "sha256": "57bc371db5c1b1086d488d0f6f614bf348d7e702cccce128d5023b646bac9eef",
+  "notes": "Wake control now preserves its existing macOS approval across normal app updates.\nATC verifies the signed helper and its live response instead of requesting re-registration after a rebuild.\nActual service configuration changes and revoked system permissions still require explicit attention.\n"
 }
