@@ -1,7 +1,7 @@
 {
-  "version": "0.37.0",
-  "build": "71",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.37.0-71-819b9c74c7bbebfa-Apple-Silicon.dmg",
-  "sha256": "819b9c74c7bbebfa99774c90d9ef5f1c2190763a696fac419cabcf9a040e7655",
-  "notes": "ACW is the new default interface: charcoal surfaces, lime accents and an updated app icon.\nChoose ACW or Classic Gold in Settings > Appearance & rooms. The selection applies immediately and survives app restarts.\nExisting room templates, furniture, office colours, accounts, agents and permissions are preserved.\n"
+  "version": "0.41.2",
+  "build": "78",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.2-78-7949c2cee9cf8494-Apple-Silicon.dmg",
+  "sha256": "7949c2cee9cf84946c542a0d4d7f2e782b25287e18749ce3ac0cb2c405a8ef4e",
+  "notes": "Improved office mouse-wheel zoom, including high-resolution mice.\nIncludes the latest employee-access and update reliability fixes.\n"
 }
