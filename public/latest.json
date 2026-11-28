@@ -1,7 +1,7 @@
 {
-  "version": "0.41.2",
-  "build": "78",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.2-78-7949c2cee9cf8494-Apple-Silicon.dmg",
-  "sha256": "7949c2cee9cf84946c542a0d4d7f2e782b25287e18749ce3ac0cb2c405a8ef4e",
-  "notes": "Improved office mouse-wheel zoom, including high-resolution mice.\nIncludes the latest employee-access and update reliability fixes.\n"
+  "version": "0.41.3",
+  "build": "79",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.3-79-8620d497cde72894-Apple-Silicon.dmg",
+  "sha256": "8620d497cde72894d5508d4da8187af2c862fbd7d5d36094b6e81f4477b31529",
+  "notes": "ATC Cloud and ATC Web now have dedicated addresses.\nNew cloud teams use atc-cloud.d0mains.xyz. Browser pairing and employee access use atc-web.d0mains.xyz.\nExisting teams and older connection links remain compatible.\n"
 }
