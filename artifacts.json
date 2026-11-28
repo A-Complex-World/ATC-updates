@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Around-the-Clock-0.33.0-55-c4c699c9bb7bd1e3-Apple-Silicon.dmg",
+    "sha256": "c4c699c9bb7bd1e356f0ad5362dc868bde072d503c06a8497ee4fa63f174a4ff",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.33.0-build55/Around-the-Clock-0.33.0-55-c4c699c9bb7bd1e3-Apple-Silicon.dmg"
+  },
+  {
+    "name": "Around-the-Clock-0.34.0-56-2f5eeb95c181672f-Apple-Silicon.dmg",
+    "sha256": "2f5eeb95c181672fb62abe679dcdff12be23ee5c1c82fd4b50f20953415dfbbc",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.34.0-build56/Around-the-Clock-0.34.0-56-2f5eeb95c181672f-Apple-Silicon.dmg"
+  },
+  {
+    "name": "Around-the-Clock-0.34.1-57-60e6df2024b41e0c-Apple-Silicon.dmg",
+    "sha256": "60e6df2024b41e0cb0a613e59bfbb10d2f3aa3cf644751fb3d11838807224441",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.34.1-build57/Around-the-Clock-0.34.1-57-60e6df2024b41e0c-Apple-Silicon.dmg"
+  },
+  {
+    "name": "Around-the-Clock-0.36.1-70-9eaf4ccc67fe3b2d-Apple-Silicon.dmg",
+    "sha256": "9eaf4ccc67fe3b2d8bc8d54c2f220590930eefc2bf2e9d0178432ece3f966adc",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.36.1-build70/Around-the-Clock-0.36.1-70-9eaf4ccc67fe3b2d-Apple-Silicon.dmg"
+  },
+  {
+    "name": "Around-the-Clock-0.37.0-71-819b9c74c7bbebfa-Apple-Silicon.dmg",
+    "sha256": "819b9c74c7bbebfa99774c90d9ef5f1c2190763a696fac419cabcf9a040e7655",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.37.0-build71/Around-the-Clock-0.37.0-71-819b9c74c7bbebfa-Apple-Silicon.dmg"
+  }
+]

@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!fetch_artifacts.py
+!artifacts.json
+!nginx.conf
+!public/
+!public/latest.json
+!public/index.html
