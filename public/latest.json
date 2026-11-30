@@ -1,7 +1,7 @@
 {
-  "version": "0.42.8",
-  "build": "89",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.8-89-25f5e9d8a24ef3ec-Apple-Silicon.dmg",
-  "sha256": "25f5e9d8a24ef3ec23494ac626502a9635df27a454841edc577018d92a7c09db",
-  "notes": "Clearer agent responses lead with outcomes, current status and next steps. Optional technical evidence can be expanded in conversations and task results. Internal tool and context status messages use plain language while original diagnostics remain available.\nDirectors compare existing teammates and verified models across connected accounts before hiring. New colleagues need a clear ongoing role and an explicit fixed model; existing agent models stay unchanged.\n"
+  "version": "0.42.9",
+  "build": "90",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.9-90-c08b991a6b56a9b4-Apple-Silicon.dmg",
+  "sha256": "c08b991a6b56a9b4d14bd65b398543f832ca791eab5e2164b861d19c9eac079f",
+  "notes": "A single Overview replaces Now and Work overview, separating In progress, your director\u2019s actions and your decisions. Technical failures no longer count as personal decisions. Directors can reconcile superseded tasks against later evidence while preserving history, and safely continue eligible local work without changing models, budgets or permissions.\n"
 }
