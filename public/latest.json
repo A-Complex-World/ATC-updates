@@ -1,7 +1,7 @@
 {
-  "version": "0.41.4",
-  "build": "80",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.41.4-80-57bc371db5c1b108-Apple-Silicon.dmg",
-  "sha256": "57bc371db5c1b1086d488d0f6f614bf348d7e702cccce128d5023b646bac9eef",
-  "notes": "Wake control now preserves its existing macOS approval across normal app updates.\nATC verifies the signed helper and its live response instead of requesting re-registration after a rebuild.\nActual service configuration changes and revoked system permissions still require explicit attention.\n"
+  "version": "0.42.0",
+  "build": "81",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.0-81-549baaf51bbc124d-Apple-Silicon.dmg",
+  "sha256": "549baaf51bbc124dfbe5ca5156e73fd5661a35e3e5f050dfaa94dfdc4b8c9590",
+  "notes": "A clearer view of your team's work, decisions and results.\n\n\u2022 Now shows current assignments, plans, dependencies and reviewable outcomes.\n\u2022 Reply to a specific agent response or result version without losing its context.\n\u2022 Pause and continue local tasks with saved progress, existing workspaces and conversation history.\n\u2022 Prioritize, adjust and stop work from the task inspector. Paused dependencies stay paused.\n\u2022 Managing Directors explicitly record reviewed outcomes, remaining work and decisions for you.\n\u2022 Results distinguish prepared, checked, integrated, installed and published work, with version-specific evidence.\n\u2022 Decisions brings questions, approvals and review handoffs into one place.\n\u2022 Isolated project workers no longer block unrelated Managing Director work.\n"
 }

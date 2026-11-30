@@ -38,5 +38,10 @@
     "name": "Around-the-Clock-0.41.4-80-57bc371db5c1b108-Apple-Silicon.dmg",
     "sha256": "57bc371db5c1b1086d488d0f6f614bf348d7e702cccce128d5023b646bac9eef",
     "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.41.4-build80/Around-the-Clock-0.41.4-80-57bc371db5c1b108-Apple-Silicon.dmg"
+  },
+  {
+    "name": "Around-the-Clock-0.42.0-81-549baaf51bbc124d-Apple-Silicon.dmg",
+    "sha256": "549baaf51bbc124dfbe5ca5156e73fd5661a35e3e5f050dfaa94dfdc4b8c9590",
+    "url": "https://github.com/A-Complex-World/ATC-updates/releases/download/v0.42.0-build81/Around-the-Clock-0.42.0-81-549baaf51bbc124d-Apple-Silicon.dmg"
   }
 ]
