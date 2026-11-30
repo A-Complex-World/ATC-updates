@@ -1,7 +1,7 @@
 {
-  "version": "0.42.2",
-  "build": "83",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.2-83-47ef2433c2516d1d-Apple-Silicon.dmg",
-  "sha256": "47ef2433c2516d1dace098de4a2e535b200760613a6022382901c0b1bcac0416",
-  "notes": "Move around your office by dragging empty floor space.\n\nDrag the zoomed office with your mouse without visible scrollbars. Agent controls remain clickable. OpenClaw offices now preserve observed activity and clearly label partial coverage instead of implying that unseen agents are idle.\n"
+  "version": "0.42.3",
+  "build": "84",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.3-84-785421a131cf0f96-Apple-Silicon.dmg",
+  "sha256": "785421a131cf0f96157b256d4c93aaa0d149a053b3d4708758ac0f27df67fcd4",
+  "notes": "Office panning without scrollbars.\n\nKeeps native macOS scrollbars hidden while zooming and dragging the floor, including when macOS uses legacy scrollbars. Includes the mouse-drag panning and accurate OpenClaw activity coverage from 0.42.2.\n"
 }
