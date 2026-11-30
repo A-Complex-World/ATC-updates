@@ -1,7 +1,7 @@
 {
-  "version": "0.42.6",
-  "build": "87",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.6-87-4b7509056d6878bf-Apple-Silicon.dmg",
-  "sha256": "4b7509056d6878bfd44242489ff7279d43ca95ecbdc9bda0169f520c78071c5c",
-  "notes": "Inline Auto Compose.\n\nSuggested messages appear as subtle text inside the empty composer. Press Tab to accept and edit, or Escape to dismiss. Enter never sends an unaccepted suggestion. Typing your own message hides the suggestion.\n\nOffice animation no longer freezes while the empty composer retains focus. Rendering is asynchronous, unused moving-card geometry is omitted, and chat groups avoid nested lazy layout.\n"
+  "version": "0.42.8",
+  "build": "89",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.8-89-25f5e9d8a24ef3ec-Apple-Silicon.dmg",
+  "sha256": "25f5e9d8a24ef3ec23494ac626502a9635df27a454841edc577018d92a7c09db",
+  "notes": "Clearer agent responses lead with outcomes, current status and next steps. Optional technical evidence can be expanded in conversations and task results. Internal tool and context status messages use plain language while original diagnostics remain available.\nDirectors compare existing teammates and verified models across connected accounts before hiring. New colleagues need a clear ongoing role and an explicit fixed model; existing agent models stay unchanged.\n"
 }
