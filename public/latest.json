@@ -1,7 +1,7 @@
 {
-  "version": "0.42.9",
-  "build": "90",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.9-90-c08b991a6b56a9b4-Apple-Silicon.dmg",
-  "sha256": "c08b991a6b56a9b4d14bd65b398543f832ca791eab5e2164b861d19c9eac079f",
-  "notes": "A single Overview replaces Now and Work overview, separating In progress, your director\u2019s actions and your decisions. Technical failures no longer count as personal decisions. Directors can reconcile superseded tasks against later evidence while preserving history, and safely continue eligible local work without changing models, budgets or permissions.\n"
+  "version": "0.42.10",
+  "build": "91",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.10-91-fcd9d1f96dbe121e-Apple-Silicon.dmg",
+  "sha256": "fcd9d1f96dbe121ec1231d78d6c451797754a1becaecb0e7dea4db0c4eac0912",
+  "notes": "Antigravity no longer asks twice for ATC-managed tools. Every action still passes the live office and agent permission checks; ungranted Mac access and external tools still require approval.\n"
 }
