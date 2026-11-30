@@ -1,7 +1,7 @@
 {
-  "version": "0.42.4",
-  "build": "85",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.4-85-866fbc8e98694518-Apple-Silicon.dmg",
-  "sha256": "866fbc8e9869451808dff31d5d9c86dba8e2e6a535f9190419a718ceb1010b21",
-  "notes": "Editable suggested replies from your Managing Director.\n\nWhen there is a clear next step, the local MD can offer a suggested message. Selecting it fills your draft for editing; sending remains your choice. Suggestions respect the selected project and stay hidden while you have a draft or attachments, or when a newer exchange makes them outdated.\n"
+  "version": "0.42.5",
+  "build": "86",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.5-86-35223a9be27cc202-Apple-Silicon.dmg",
+  "sha256": "35223a9be27cc2027639d9c0f9c45ae94445d6e8d7e5ec831518b13678eee3e7",
+  "notes": "A calmer, more responsive message composer.\n\nSuggested next messages sit beside the draft and remain editable before sending. The latest reply is easier to read, while task details are collapsible. Older chat messages load on demand without deleting history. Text measurements are reused, and office animations and floating messages rest while you write.\n"
 }
