@@ -1,7 +1,7 @@
 {
-  "version": "0.42.3",
-  "build": "84",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.3-84-785421a131cf0f96-Apple-Silicon.dmg",
-  "sha256": "785421a131cf0f96157b256d4c93aaa0d149a053b3d4708758ac0f27df67fcd4",
-  "notes": "Office panning without scrollbars.\n\nKeeps native macOS scrollbars hidden while zooming and dragging the floor, including when macOS uses legacy scrollbars. Includes the mouse-drag panning and accurate OpenClaw activity coverage from 0.42.2.\n"
+  "version": "0.42.4",
+  "build": "85",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.4-85-866fbc8e98694518-Apple-Silicon.dmg",
+  "sha256": "866fbc8e9869451808dff31d5d9c86dba8e2e6a535f9190419a718ceb1010b21",
+  "notes": "Editable suggested replies from your Managing Director.\n\nWhen there is a clear next step, the local MD can offer a suggested message. Selecting it fills your draft for editing; sending remains your choice. Suggestions respect the selected project and stay hidden while you have a draft or attachments, or when a newer exchange makes them outdated.\n"
 }
