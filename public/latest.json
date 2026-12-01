@@ -1,7 +1,7 @@
 {
-  "version": "0.42.12",
-  "build": "93",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.12-93-d47301bb5c280620-Apple-Silicon.dmg",
-  "sha256": "d47301bb5c280620413bed8803bc2968a5d27552866077e59a278d1a8ab35052",
-  "notes": "Read-only director reports can run while another agent waits for approval when they do not share files. Overview shows why director work is waiting and what you can do next. Older handoffs without a specific request return to the director for clarification.\n"
+  "version": "0.42.13",
+  "build": "94",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.13-94-a8efc8838c8d02ac-Apple-Silicon.dmg",
+  "sha256": "a8efc8838c8d02acc934bbd10affa0fd7d67cf9731c9816e79a1c55cc3a2f05e",
+  "notes": "The director reviews blocked work with dependents automatically. Overview highlights recent work, next steps and requests for you. Save a pending approval and pause its task, then continue from the checkpoint. Result versions show their own review and delivery evidence. The browser mirror shows when your Mac accepts a decision and supports saved questions.\n"
 }
