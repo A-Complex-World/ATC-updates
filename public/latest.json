@@ -1,7 +1,7 @@
 {
-  "version": "0.42.10",
-  "build": "91",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.10-91-fcd9d1f96dbe121e-Apple-Silicon.dmg",
-  "sha256": "fcd9d1f96dbe121ec1231d78d6c451797754a1becaecb0e7dea4db0c4eac0912",
-  "notes": "Antigravity no longer asks twice for ATC-managed tools. Every action still passes the live office and agent permission checks; ungranted Mac access and external tools still require approval.\n"
+  "version": "0.42.11",
+  "build": "92",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.11-92-ca83e3cd8d6b789d-Apple-Silicon.dmg",
+  "sha256": "ca83e3cd8d6b789d0a6534b13cf7c67cf02e89802f62b6c4dd7f5cb70ba9def1",
+  "notes": "Managing directors automatically receive completed project work for review. Pending approvals and questions stay visible on the office floor while the composer or an agent workstation is open.\n"
 }
