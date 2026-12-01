@@ -1,7 +1,7 @@
 {
-  "version": "0.42.11",
-  "build": "92",
-  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.11-92-ca83e3cd8d6b789d-Apple-Silicon.dmg",
-  "sha256": "ca83e3cd8d6b789d0a6534b13cf7c67cf02e89802f62b6c4dd7f5cb70ba9def1",
-  "notes": "Managing directors automatically receive completed project work for review. Pending approvals and questions stay visible on the office floor while the composer or an agent workstation is open.\n"
+  "version": "0.42.12",
+  "build": "93",
+  "downloadURL": "https://atc-updates.d0mains.xyz/releases/Around-the-Clock-0.42.12-93-d47301bb5c280620-Apple-Silicon.dmg",
+  "sha256": "d47301bb5c280620413bed8803bc2968a5d27552866077e59a278d1a8ab35052",
+  "notes": "Read-only director reports can run while another agent waits for approval when they do not share files. Overview shows why director work is waiting and what you can do next. Older handoffs without a specific request return to the director for clarification.\n"
 }
